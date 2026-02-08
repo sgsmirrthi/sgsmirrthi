@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Smirrthi 👋
 
-<!--
-**sgsmirrthi/sgsmirrthi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical and Electronics Engineering Student  
+⚡ Interested in Power Systems, Control Systems, and MATLAB  
+🛠️ Learning Simulink, Automation and IOT, and JAVA 
 
-Here are some ideas to get you started:
+## Skills
+- MATLAB / Simulink
+- Electric circuit analysis
+- Control Systems
+- Power systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- GitHub: https://github.com/sgsmirrthi
+
